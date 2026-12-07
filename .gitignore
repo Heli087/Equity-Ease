@@ -1,0 +1,20 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+serviceAccountKey*.json
+
+# Build files
+dist/
+build/
+
+# Documents and archives
+*.pdf
+*.zip
